@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectoLearn | Interactive Election Guide</title>
+    <meta name="description" content="Learn about the election process step-by-step with ElectoLearn. Simple, interactive, and beginner-friendly.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">Electo<span>Learn</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#registration">Registration</a></li>
+                <li><a href="#voting">Voting</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-content container">
+            <h1>Master the <span>Election Process</span></h1>
+            <p>Democracy starts with understanding. Explore how your voice becomes a vote, and how every vote shapes the future.</p>
+            <div class="hero-btns">
+                <a href="#registration" class="btn primary">Start Learning</a>
+                <a href="#quiz" class="btn secondary">Take the Quiz</a>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+    </header>
+
+    <main>
+        <section id="registration" class="step-section">
+            <div class="container">
+                <div class="section-badge">Step 01</div>
+                <h2>Voter Registration</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Why Register?</h3>
+                        <p>Registration ensures you are eligible to vote and helps prevent fraud. It's the first step in exercising your democratic right.</p>
+                    </div>
+                    <div class="card">
+                        <h3>How to Register</h3>
+                        <p>Most democracies allow online registration, at post offices, or government centers. You'll need proof of identity and residence.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Check Your Status</h3>
+                        <p>Always verify your registration details weeks before an election to ensure there are no surprises at the polls.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="voting" class="step-section alt-bg">
+            <div class="container">
+                <div class="section-badge">Step 02</div>
+                <h2>The Voting Process</h2>
+                <div class="voting-steps">
+                    <div class="v-step">
+                        <div class="v-icon">📍</div>
+                        <div class="v-text">
+                            <h3>Find Your Polling Station</h3>
+                            <p>Locate your assigned voting location based on your registered address.</p>
+                        </div>
+                    </div>
+                    <div class="v-step">
+                        <div class="v-icon">🆔</div>
+                        <div class="v-text">
+                            <h3>Verify Identity</h3>
+                            <p>Bring a valid photo ID. Officials will check your name against the voter roll.</p>
+                        </div>
+                    </div>
+                    <div class="v-step">
+                        <div class="v-icon">🗳️</div>
+                        <div class="v-text">
+                            <h3>Cast Your Ballot</h3>
+                            <p>Mark your choice privately on a paper ballot or digital machine. Your vote is secret!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="results" class="step-section">
+            <div class="container">
+                <div class="section-badge">Step 03</div>
+                <h2>Counting & Results</h2>
+                <div class="results-info">
+                    <div class="info-content">
+                        <h2>How are votes counted?</h2>
+                        <p>Once polls close, ballots are securely transported to counting centers. Each ballot is verified and tallied by officials, often with observers from different parties present to ensure fairness.</p>
+                        <p>The candidate or party with the majority (or plurality, depending on the system) is declared the winner after all valid votes are processed.</p>
+                    </div>
+                    <div class="interactive-demo">
+                        <div class="demo-card">
+                            <h4>Simulation: Vote Tally</h4>
+                            <div class="tally-row">
+                                <span>Candidate A</span>
+                                <div class="bar-bg"><div class="bar" id="barA" style="width: 0%"></div></div>
+                                <span id="valA">0%</span>
+                            </div>
+                            <div class="tally-row">
+                                <span>Candidate B</span>
+                                <div class="bar-bg"><div class="bar" id="barB" style="width: 0%"></div></div>
+                                <span id="valB">0%</span>
+                            </div>
+                            <button id="simulateBtn" class="btn small">Run Simulation</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz" class="quiz-section">
+            <div class="container">
+                <div class="quiz-container">
+                    <h2>Test Your Knowledge</h2>
+                    <div id="quiz-box">
+                        <p id="question">Loading question...</p>
+                        <div id="options" class="options-grid"></div>
+                        <div id="feedback" class="feedback"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ElectoLearn. Educating for a better democracy.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
